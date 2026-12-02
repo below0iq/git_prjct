@@ -1,2 +1,2 @@
-версия А
+версия Б
 kfc and watermelon
