@@ -1,1 +1,1 @@
-Путин бомба взрыв чечня
+kfc and watermelon
